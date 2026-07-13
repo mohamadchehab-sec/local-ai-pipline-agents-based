@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Debug transcripts the scripts write at runtime (timestamped)
+Agents_debug_*.txt
+terminal_chat_debug_*.txt
+
+# Private local notes (not for publishing)
+_LOCAL_NOTES.md
